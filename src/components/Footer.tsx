@@ -8,7 +8,8 @@ export default function Footer() {
           </p>
 
           <div className="space-y-1 leading-relaxed text-left w-fit mx-auto md:mx-0">
-            <p>所在地：千葉県千葉市若葉区殿台町125-1（千葉営業所）</p>
+            <p>所在地：千葉県千葉市若葉区殿台町125-1
+              穴川インターウェルズ21　A（千葉営業所）</p>
             <p>
               サイト：
               <a
